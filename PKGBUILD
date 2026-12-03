@@ -6,7 +6,7 @@
 
 pkgbase=linux-t2
 pkgver=7.3.6.arch1
-pkgrel=4
+pkgrel=5
 pkgdesc='Linux for T2 Macs'
 url='https://github.com/archlinux/linux'
 arch=(
@@ -48,9 +48,9 @@ options=(
 )
 _srcname=linux-${pkgver%.*}
 _srctag=v${pkgver%.*}-${pkgver##*.}
-T2_PATCH_HASH=d4ff0372482316c744b4340f42bd464ab89d8dae
+T2_PATCH_HASH=95b8856109fc2cae8df0f34384aea25cfeac5dea
 _anime=Watanare
-_slogan=Nonbinary-Is-Valid
+_slogan=Protect-Queer-Youth
 source=(
   https://cdn.kernel.org/pub/linux/kernel/v${pkgver%%.*}.x/${_srcname}.tar.{xz,sign}
   $url/releases/download/$_srctag/linux-$_srctag.patch.zst{,.sig}
@@ -68,13 +68,13 @@ sha256sums=('8183d475a76a0faffa92d6cd500af421f589dfd0300a0f1060bb875e11d45723'
             'SKIP'
             'e76df8ca615ad71eb9cc214b8293202287a4efb1136098972a832d2ce72a02bf'
             'SKIP'
-            '01ca2b12092207728dc6cc8fc8b8b0a6b14bdc13499a688563cbb5ca5a95d07a')
+            '9e15324702807973ebbacc86e7481eb04ccf09def3426e392af0aead84c96f64')
 sha256sums_x86_64=('4f1c75c66623f09b80c4adcafd998377fea51ae962c26e0a30656e3edd873069')
 b2sums=('78da05b71d4fb975d759e7e9f74917531fc06b0740cdf9eab69b1d7b838d6a0cc19a087a629bb41eb4ae77f9ca745cd309e4d90911e4b74347016a059b3fac02'
         'SKIP'
         '5ca895061b555f0561546525f1ab213fe27c1ba7e6a0bbe0f4c6bc7b135db707bd8162d47d107bf2ec862a09b34f970a3b151c6267540d3b20366e102e3421e7'
         'SKIP'
-        '489edfe88c6f1c97ab16464b074e26d4cbf2eadce15d1f7f071f2de298a554cea990569d52de7da8a3325720fdd9aacc5839aedb93e32bd27ebe36eea645ebc1')
+        '06b1dafe0f935e5b57473cd33bd63ff5bad3db088678543d91774a2f9f440672ffc7c546dc597391943d8416351e058bdf3e333010e92050fa21dba0c29f9680')
 b2sums_x86_64=('717e22962ab421d31fed9e50f9c82e58dc749a76823fb540b8e4830b467aa8d38ace5121105d70d6c6ef317551bcf7b796cdc15e6c896df9d62225c320b77262')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
