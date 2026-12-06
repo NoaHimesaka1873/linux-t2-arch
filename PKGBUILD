@@ -5,8 +5,8 @@
 #               apple-ibridge drivers, respectively.
 
 pkgbase=linux-t2
-pkgver=7.3.6.arch1
-pkgrel=6
+pkgver=7.3.7.arch1
+pkgrel=1
 pkgdesc='Linux for T2 Macs'
 url='https://github.com/archlinux/linux'
 arch=(
@@ -50,7 +50,7 @@ _srcname=linux-${pkgver%.*}
 _srctag=v${pkgver%.*}-${pkgver##*.}
 T2_PATCH_HASH=210dd28b751eb389c55e25689aa042d3b6d992f9
 _anime=Watanare
-_slogan=Love-Is-Love
+_slogan=Black-Lives-Matter
 source=(
   https://cdn.kernel.org/pub/linux/kernel/v${pkgver%%.*}.x/${_srcname}.tar.{xz,sign}
   $url/releases/download/$_srctag/linux-$_srctag.patch.zst{,.sig}
@@ -64,18 +64,18 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   83BC8889351B5DEBBB68416EB8AC08600F108CDF  # Jan Alexander Steffens (heftig)
 )
-sha256sums=('8183d475a76a0faffa92d6cd500af421f589dfd0300a0f1060bb875e11d45723'
+sha256sums=('c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d'
             'SKIP'
-            'e76df8ca615ad71eb9cc214b8293202287a4efb1136098972a832d2ce72a02bf'
+            '23037457924ee72147064f56db027d8d59ad5a5717bf8579fe4b264d81531a51'
             'SKIP'
             '53208961ee1baa970d3e1e6e6f079be34da965176512572c1c2cada7cd7af07f')
-sha256sums_x86_64=('4f1c75c66623f09b80c4adcafd998377fea51ae962c26e0a30656e3edd873069')
-b2sums=('78da05b71d4fb975d759e7e9f74917531fc06b0740cdf9eab69b1d7b838d6a0cc19a087a629bb41eb4ae77f9ca745cd309e4d90911e4b74347016a059b3fac02'
+sha256sums_x86_64=('8cd138e323903cbed284b44296e2c25905dc99eed8ecc85bf56fd5664e93b8fd')
+b2sums=('3a1e78505f93384354c0e0561b88e46dbbb92e35d0a0187a65c385324a5c3491363dbba9fd7bf4f95a12e8b878fbdd74fbc216f1b461a1f4c1df516edd597efd'
         'SKIP'
-        '5ca895061b555f0561546525f1ab213fe27c1ba7e6a0bbe0f4c6bc7b135db707bd8162d47d107bf2ec862a09b34f970a3b151c6267540d3b20366e102e3421e7'
+        '5fd182a189e7b6874b5c94c6f2f1ad4a60fa09ccf83e8de4066ffcb6b32526943b4814018eb5c66f5a6b383c34615cea2edac25ea678e1dad13131f629c77fe8'
         'SKIP'
         '7634e384d45e18be5d6e81408b82909a8db81f2db504dcad58e57f6b950297887b9a3611c055d54f3ecadc9813dc1310000b78f0c9b8c8a55c2d12aac26f172b')
-b2sums_x86_64=('717e22962ab421d31fed9e50f9c82e58dc749a76823fb540b8e4830b467aa8d38ace5121105d70d6c6ef317551bcf7b796cdc15e6c896df9d62225c320b77262')
+b2sums_x86_64=('119cee1019bc9cb1f16be0ad390abc147b9998c85027063b42e28a93cb4315faa0cbeffc4554bd9ce91ff6da076818053dbad48451f9f2c525906d6fc90d2d82')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 
