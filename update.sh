@@ -44,7 +44,7 @@ if [ "$OLD_VER" == "$VER" ]; then
 		NEW_PKGREL=$((OLD_PKGREL + 1))
 		sed -i "s/^T2_PATCH_HASH=.*/T2_PATCH_HASH=$T2_PATCH_HASH/" PKGBUILD
 		sed -i "s/^pkgrel=.*/pkgrel=$NEW_PKGREL/" PKGBUILD
-		rotate_slogan
+		#rotate_slogan  # slogans disabled, see PKGBUILD
 		updpkgsums
 		touch do_pr
 		exit 0
@@ -58,11 +58,11 @@ sed -i "s/^T2_PATCH_HASH=.*/T2_PATCH_HASH=$T2_PATCH_HASH/" PKGBUILD
 sed -i "s/^pkgrel=.*/pkgrel=1/" PKGBUILD
 sed -i "s/^pkgver=.*/pkgver=$VER/" PKGBUILD
 
-# New anime every major release (7.3 -> 7.4), new slogan every version.
+# New anime every major release (7.3 -> 7.4). New slogan every version (disabled for now).
 if [ "$(echo "$OLD_VER" | cut -d. -f1-2)" != "$(echo "$VER" | cut -d. -f1-2)" ]; then
 	rotate_anime
 fi
-rotate_slogan
+#rotate_slogan  # slogans disabled, see PKGBUILD
 
 updpkgsums
 
