@@ -5,7 +5,7 @@
 #               apple-ibridge drivers, respectively.
 
 pkgbase=linux-t2
-pkgver=7.3.7.arch1
+pkgver=7.3.8.arch1
 pkgrel=1
 pkgdesc='Linux for T2 Macs'
 url='https://github.com/archlinux/linux'
@@ -65,15 +65,15 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   83BC8889351B5DEBBB68416EB8AC08600F108CDF  # Jan Alexander Steffens (heftig)
 )
-sha256sums=('c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d'
+sha256sums=('92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec'
             'SKIP'
-            '23037457924ee72147064f56db027d8d59ad5a5717bf8579fe4b264d81531a51'
+            'a0ec177eb3a93f03227724b7a509f2aa91f78ed25cbfa24f0758b0b8fc927133'
             'SKIP'
             '53208961ee1baa970d3e1e6e6f079be34da965176512572c1c2cada7cd7af07f')
 sha256sums_x86_64=('8cd138e323903cbed284b44296e2c25905dc99eed8ecc85bf56fd5664e93b8fd')
-b2sums=('3a1e78505f93384354c0e0561b88e46dbbb92e35d0a0187a65c385324a5c3491363dbba9fd7bf4f95a12e8b878fbdd74fbc216f1b461a1f4c1df516edd597efd'
+b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
         'SKIP'
-        '5fd182a189e7b6874b5c94c6f2f1ad4a60fa09ccf83e8de4066ffcb6b32526943b4814018eb5c66f5a6b383c34615cea2edac25ea678e1dad13131f629c77fe8'
+        '3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798'
         'SKIP'
         '7634e384d45e18be5d6e81408b82909a8db81f2db504dcad58e57f6b950297887b9a3611c055d54f3ecadc9813dc1310000b78f0c9b8c8a55c2d12aac26f172b')
 b2sums_x86_64=('119cee1019bc9cb1f16be0ad390abc147b9998c85027063b42e28a93cb4315faa0cbeffc4554bd9ce91ff6da076818053dbad48451f9f2c525906d6fc90d2d82')
