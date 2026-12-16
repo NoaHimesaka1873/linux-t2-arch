@@ -6,7 +6,7 @@
 
 pkgbase=linux-t2
 pkgver=7.3.8.arch1
-pkgrel=2
+pkgrel=3
 pkgdesc='Linux for T2 Macs'
 url='https://github.com/archlinux/linux'
 arch=(
@@ -48,7 +48,7 @@ options=(
 )
 _srcname=linux-${pkgver%.*}
 _srctag=v${pkgver%.*}-${pkgver##*.}
-T2_PATCH_HASH=b0de84161e5e39c1eaa8b32d63c6fe82f97e9db0
+T2_PATCH_HASH=71d6d7c408f84152a4d67db9a784541950eaa477
 _anime=Watanare
 # Slogans disabled 2026-12-07 (did their job on Omarchy). Remove for good if they don't sync again by 2027-01-07.
 #_slogan=Love-Is-Love
@@ -69,13 +69,13 @@ sha256sums=('92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec'
             'SKIP'
             'a0ec177eb3a93f03227724b7a509f2aa91f78ed25cbfa24f0758b0b8fc927133'
             'SKIP'
-            '21cff0b22fa0efe6207bc508d3fe6b84ecb09b23c66f5119db69833bcc498d7c')
+            '9e4448ae69c10a3dc962a7aeac3dd7a8edc1cad551a57253031395e8baa4961b')
 sha256sums_x86_64=('8cd138e323903cbed284b44296e2c25905dc99eed8ecc85bf56fd5664e93b8fd')
 b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
         'SKIP'
         '3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798'
         'SKIP'
-        '95c028652b617ee4329743d26698a52ea79dbc163dd4d0d4cd5df49cded7fd639d3c110ebaad9ccb80a65f2c155e54fd1f322d1c517f787b58bc352c4f984691')
+        '6482223322bbc62b06b59405f9631f2c371d2596b3b83beeffec111c166927c369f97b2e8e6099d2cd44a1a39138da9ad818a1f376ddf90996a790a7867a6f8f')
 b2sums_x86_64=('119cee1019bc9cb1f16be0ad390abc147b9998c85027063b42e28a93cb4315faa0cbeffc4554bd9ce91ff6da076818053dbad48451f9f2c525906d6fc90d2d82')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
