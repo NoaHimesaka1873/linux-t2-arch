@@ -5,8 +5,8 @@
 #               apple-ibridge drivers, respectively.
 
 pkgbase=linux-lts-t2
-pkgver=6.18.67
-pkgrel=2
+pkgver=6.18.68
+pkgrel=1
 pkgdesc='LTS Linux for T2 Macs'
 url="https://gitlab.archlinux.org/archlinux/packaging/packages/linux-lts"
 arch=(
@@ -47,7 +47,7 @@ options=(
 )
 _srcname=linux-$pkgver
 _srctag=v$pkgver
-T2_PATCH_HASH=c63d3c03c652410a104ceea97c12f925dcbabef7
+T2_PATCH_HASH=22dff615803fa496934cd77e75f5611d5805d0b7
 _anime=YuruYuri
 # Slogans disabled 2026-12-07 (did their job on Omarchy). Remove for good if they don't sync again by 2027-01-07.
 #_slogan=No-Fashtech-In-My-Kernel
@@ -65,20 +65,20 @@ validpgpkeys=(
   ABAF11C65A2970B130ABE3C479BE3E4300411886  # Linus Torvalds
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
 )
-sha256sums=('5101aecb9198c8153f6915b5f5186333b8e5f01b7f19ae465f39c14dc3a0a54c'
+sha256sums=('9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b'
             'SKIP'
             '0bb3b4cda53db35c10e0a34defb5f52f3c91895d7b4a9f93b3f40f5401a71e02'
             '70d54dfde13e52ea1109c4222a987a29ada68feec35dca9ce4afd6f7977e8740'
             '44caa7c6a79055539f16ab118bece58934cdf93557643a50017634366c864b91'
-            'a71d7304e10184d05f9f89f7e180e938c7858aca463f03268f7d42db04579930')
-sha256sums_x86_64=('97daf031987d101e996715376de23e7ffbe56d47157252adae39013017e70a9c')
-b2sums=('f688545c01d3aaceb7f44d7741c49598c1567a7235d715df713beeaefe80550a5375948facaeba3ea7a107dea9f893d44d9cb3c907375a61819a2a4653bd5f13'
+            '775de8f63a269d188d4246edd53877b2829e45b71f32229107bd65048ec363b0')
+sha256sums_x86_64=('a0eafe40e2feaa91e96e3ca5337297b7b2d52b483ccfee8ac321d6758c9ffa36')
+b2sums=('9bb924b42a3f8197ad16d80d6cc83039f2560840f7d0b655b9023a65736ffb40cedf6f833b7b482347055a75915207e60d13e3ca061adf2b9c2c3179f05183e8'
         'SKIP'
         'f98f4a2e714f7c9e05740caaad2bf014065ec950c096df74a3dee8b2ce6549f034adf6f87a76168f513aa68eb738edbdb6fe1a3f1b3a5104201c65199b5b931e'
         '6ca246df80fa85f9c21d090f87ee31e33acb02f3c1147944750e0896ebf199bc0cf427a164dacbdd9baa26dbdbce2fabd89ebdb6a8ce5dae83fc455b27a56cc8'
         'a612d5ea58485eeaa5cce0b30074ab3188f4321c4759448780de2f3f656821356d640df433e31bd4e8f2c9719c8e275374ddea29b9504335ed0981be5ac7bf7b'
-        '07c70447ed0e13e4827360bde66836da0b9c03ce89a4d8df5c669c024eb660496975e5ce306ee8610dbfcbf3c1605f97db2ea15435929dc6ccd0513c8c89a866')
-b2sums_x86_64=('badfee7e003f51cf65fff32dbc138f1e3d39693784c934febb0223228bed72a402e0a56e37f612068caddd874d179ee0ce370a894a004c3852dc0ceb0555088a')
+        '13a91096bf99864ce8297018b6025845f3c487472e07d7c431dce95e9412f2e44174588a3920eaa6795ea987e9b1e433ff5436cdc764dd0882914913232b8501')
+b2sums_x86_64=('39c3a4c39eb3e1f613421b576f411915c3ec70420a8e74becb1b9f3dd5466def8c88e41f5606e8696142a4eb3dc62c574ce2203c4377b9d9b75605d3706bb9f4')
 
 # https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc
 
