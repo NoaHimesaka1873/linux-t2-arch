@@ -6,7 +6,7 @@
 
 pkgbase=linux-lts-t2
 pkgver=6.18.71
-pkgrel=1
+pkgrel=2
 pkgdesc='LTS Linux for T2 Macs'
 url="https://gitlab.archlinux.org/archlinux/packaging/packages/linux-lts"
 arch=(
@@ -47,7 +47,7 @@ options=(
 )
 _srcname=linux-$pkgver
 _srctag=v$pkgver
-T2_PATCH_HASH=dd0a753012bd1ee7d84ad7d585b43846d447c527
+T2_PATCH_HASH=c7a99e2a5954f082a5fffa01e0642f2b0ebc070d
 _anime=YuruYuri
 # Slogans disabled 2026-12-07 (did their job on Omarchy). Remove for good if they don't sync again by 2027-01-07.
 #_slogan=No-Fashtech-In-My-Kernel
@@ -70,14 +70,14 @@ sha256sums=('d11c81147c62c5e79497a5b21c53e157cc76ffca768b677f52d8433664896536'
             '0bb3b4cda53db35c10e0a34defb5f52f3c91895d7b4a9f93b3f40f5401a71e02'
             '70d54dfde13e52ea1109c4222a987a29ada68feec35dca9ce4afd6f7977e8740'
             '44caa7c6a79055539f16ab118bece58934cdf93557643a50017634366c864b91'
-            '6b72170ccf6a801284712fa9ea940781cfc9cd11b6b0d654d170f46378081022')
+            '0f816904d8b2a05f9b3a526017ee76aa270a02708e9d6382a98547af1de70f2b')
 sha256sums_x86_64=('a0eafe40e2feaa91e96e3ca5337297b7b2d52b483ccfee8ac321d6758c9ffa36')
 b2sums=('c61223db9105770892387d90fcb46bb5e796f92482a953ad01bb186115a32ba5ee393fa8c342bc60d8141a4a4117655837c905ded0235039a2036bf04f9f7743'
         'SKIP'
         'f98f4a2e714f7c9e05740caaad2bf014065ec950c096df74a3dee8b2ce6549f034adf6f87a76168f513aa68eb738edbdb6fe1a3f1b3a5104201c65199b5b931e'
         '6ca246df80fa85f9c21d090f87ee31e33acb02f3c1147944750e0896ebf199bc0cf427a164dacbdd9baa26dbdbce2fabd89ebdb6a8ce5dae83fc455b27a56cc8'
         'a612d5ea58485eeaa5cce0b30074ab3188f4321c4759448780de2f3f656821356d640df433e31bd4e8f2c9719c8e275374ddea29b9504335ed0981be5ac7bf7b'
-        '88ad52e973eb7e7f4c41c1d27b1c91d18254fe5c28ca189545a3bb8643544693b53093492fd8dd0b1a578426739784123ad13066277f8952c6401ff21861c867')
+        'd55c3e3c7bab1a7173d0f295790872667d9883e13cc229cde13552ca3b00ef3621220736413bddd52f3da0fbd10fb6811c278c3347d69f51db71817eb0426158')
 b2sums_x86_64=('39c3a4c39eb3e1f613421b576f411915c3ec70420a8e74becb1b9f3dd5466def8c88e41f5606e8696142a4eb3dc62c574ce2203c4377b9d9b75605d3706bb9f4')
 
 # https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc
